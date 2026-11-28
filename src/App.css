@@ -1,0 +1,171 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 35px 25px;
+  font-family: Arial, sans-serif;
+  color: #1e293b;
+  background-color: #edf4fb;
+
+  background-image:
+    linear-gradient(rgba(100, 130, 160, 0.10) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(100, 130, 160, 0.10) 1px, transparent 1px);
+
+  background-size: 35px 35px;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+
+h1 {
+  color: #1e3a5f;
+  font-size: 27px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #1e3a5f;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+
+.control-card {
+  background: rgba(255,255,255,0.5);
+  border: 1px solid #dbe5f0;
+  border-radius: 16px;
+  padding: 28px;
+  margin: 25px auto;
+  box-shadow: 0 5px 18px rgba(22, 28, 71, 0.952);
+}
+
+.section-heading {
+  margin-bottom: 25px;
+  border-bottom: 1px solid rgb(0, 0, 0);
+  padding-bottom: 15px;
+}
+
+.section-heading p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 5px 0 0;
+}
+
+.slider-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px 40px;
+}
+
+.slider-group {
+  width: 100%;
+}
+
+.slider-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.slider-label {
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 600;}
+
+.slider-description {
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 5px 0 0;
+}
+
+.slider-value {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 7px 11px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.robot-slider {
+  width: 100%;
+  accent-color: #2563eb;
+  cursor: pointer;
+  display: block;
+}
+
+.slider-range {
+  display: flex;
+  justify-content: space-between;
+  color: #94a3b8;
+  font-size: 11px;
+  margin-top: 7px;
+}
+
+
+.movement-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.movement-table th {
+  background: #eff6ff;
+  color: #1e3a5f;
+  padding: 13px 10px;
+  text-align: center;
+}
+
+.movement-table td {
+  padding: 12px 10px;
+  text-align: center;
+  border-bottom: 1px solid #e5edf5;
+}
+
+.movement-table tr:hover {
+  background: #f8fafc;
+}
+
+
+canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 15px auto;
+  background: rgb(255, 255, 255);
+  border: 1px solid #dbe5f0;
+  border-radius: 12px;
+}
+
+
+@media (max-width: 650px) {
+  body {
+    padding: 15px;
+  }
+
+  .slider-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .control-card {
+    padding: 18px;
+   
+  }
+
+  .movement-table {
+    font-size: 11px;
+  }
+  
+}
